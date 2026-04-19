@@ -1,0 +1,1 @@
+I build this project to finishing assignment of odin projects in fundamentals part, trying to refreshing some of how fundamentals works.
